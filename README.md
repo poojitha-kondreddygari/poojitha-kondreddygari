@@ -6,7 +6,7 @@ Aspiring Data Analyst | Business Intelligence | Environmental and Research Analy
 I have an academic background in Civil Engineering and Nanotechnology, with an interest in data analysis, interactive reporting, environmental research and evidence-based decision-making.
 
 ## Education
-- M.Tech Nanotechnology – JNTUA, 2024–2026 | CGPA: 9.21
+- M.Tech Nanotechnology – JNTUA, 2024–2026 | CGPA: 9.12
 - B.Tech Civil Engineering – AITS Rajampet, 2020–2024 | CGPA: 8.65
 
 ## Technical Skills
