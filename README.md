@@ -17,6 +17,8 @@ I have an academic background in Civil Engineering and Nanotechnology, with an i
 - Research: Experimental Data Analysis and Scientific Reporting
 
 ## Projects
+- [Andhra Pradesh Groundwater Quality Analysis](https://github.com/poojitha-kondreddygari/andhra-pradesh-groundwater-quality-analysis)
+  - An interactive Power BI dashboard analyzing approximately 11,000 groundwater monitoring records using Power Query, DAX, district-wise comparisons and data completeness analysis.
 - [Sales Insights – Power BI & SQL (Guided Project)](https://github.com/poojitha-civil/SALES_INSIGHTS)
 - [Soil Erosion Assessment using ArcGIS](https://github.com/poojitha-civil/ESTIMATION-OF-SOIL-EROSION-USING-ARCGIS-AND-USLE-MODEL-NEAR-CHEYYERU-RIVER)
 - IEI-funded postgraduate research on green-synthesized Fe₃O₄ nanoparticles for water purification. Unpublished results remain confidential.
